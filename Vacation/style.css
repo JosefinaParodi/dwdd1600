@@ -1,0 +1,767 @@
+
+/* ==============================
+   ESCAPE TRAVEL - MAIN STYLESHEET
+============================== */
+
+/* GOOGLE FONTS */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: #34464b;
+    background-color: #faf8f3;
+    line-height: 1.7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 75px 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #234c55;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2.4rem;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #b28b62;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+
+/* ==============================
+   HEADER AND NAVIGATION
+============================== */
+
+.site-header {
+    background-color: #ffffff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+    position: relative;
+    z-index: 10;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #234c55;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #b28b62;
+    margin-left: 5px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #43585d;
+    transition: color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: #b28b62;
+}
+
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.button {
+    display: inline-block;
+    background: linear-gradient(135deg, #315f68, #23464f);
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(35, 70, 79, 0.2);
+    transition: 0.3s ease;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(35, 70, 79, 0.25);
+}
+
+.button-light {
+    background: #ffffff;
+    color: #234c55;
+}
+
+
+/* ==============================
+   HOME PAGE HERO
+============================== */
+
+.hero {
+    min-height: 570px;
+    background-image:
+        linear-gradient(rgba(17, 48, 54, 0.35), rgba(17, 48, 54, 0.55)),
+        url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1800');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: #ffffff;
+}
+
+.hero-content .eyebrow {
+    color: #f2d5ad;
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-size: clamp(2.8rem, 6vw, 4.8rem);
+    margin: 20px 0;
+}
+
+.hero-content p:not(.eyebrow) {
+    font-size: 1.05rem;
+    max-width: 520px;
+}
+
+.hero .button {
+    background: #ffffff;
+    color: #234c55;
+}
+
+
+/* ==============================
+   INTRODUCTION
+============================== */
+
+.intro {
+    max-width: 900px;
+    text-align: center;
+}
+
+.intro p:not(.eyebrow) {
+    color: #66777a;
+    font-size: 0.95rem;
+}
+
+
+/* ==============================
+   FEATURED DESTINATIONS
+============================== */
+
+.featured {
+    background: #f0eee7;
+    text-align: center;
+}
+
+.destination-preview {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.preview-card {
+    background: #ffffff;
+    border: 1px solid #e5ded2;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+    text-align: left;
+}
+
+.preview-card:hover {
+    transform: translateY(-5px);
+}
+
+.preview-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.preview-card h3 {
+    margin: 20px 20px 8px;
+    font-size: 1.4rem;
+}
+
+.preview-card p {
+    margin: 0 20px 25px;
+    color: #6d7b7d;
+    font-size: 0.85rem;
+}
+
+
+/* ==============================
+   TESTIMONIALS
+============================== */
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.testimonial {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e7e1d7;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.testimonial p {
+    color: #66777a;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.testimonial h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    margin-top: 20px;
+}
+
+
+/* ==============================
+   CALL TO ACTION
+============================== */
+
+.callout {
+    background: linear-gradient(135deg, #315f68, #203f48);
+    text-align: center;
+    padding: 70px 20px;
+    color: #ffffff;
+}
+
+.callout h2 {
+    color: #ffffff;
+}
+
+.callout p {
+    color: #e1e9e8;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+.site-footer {
+    background: #1d353b;
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.site-footer h2 {
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+
+.site-footer p {
+    font-size: 0.85rem;
+    color: #d2dcda;
+}
+
+.site-footer a:hover {
+    color: #e1bd91;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+
+/* ==============================
+   RESPONSIVE TABLET DESIGN
+============================== */
+
+@media screen and (max-width: 850px) {
+
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 18px;
+    }
+
+    .destination-preview,
+    .testimonial-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ==============================
+   RESPONSIVE PHONE DESIGN
+============================== */
+
+@media screen and (max-width: 600px) {
+
+    .header-content {
+        padding: 20px 0;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    nav li {
+        width: 100%;
+    }
+
+    nav a {
+        display: block;
+        text-align: center;
+        background: #f0eee7;
+        border-radius: 25px;
+        padding: 10px 15px;
+        width: 100%;
+    }
+
+    nav a.active {
+        background: #315f68;
+        color: #ffffff;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 45px 7%;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .destination-preview,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .preview-card img {
+        height: 250px;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+}
+
+
+/* ==============================
+   DESTINATIONS GALLERY
+============================== */
+
+.page-banner {
+    background: linear-gradient(135deg, #e9e5d9, #f8f5ed);
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.page-banner h1 {
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    margin: 15px 0;
+}
+
+.page-banner p:not(.eyebrow) {
+    color: #66777a;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.gallery-card {
+    margin: 0;
+    background: #ffffff;
+    border: 1px solid #e2dbd0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.gallery-card figcaption {
+    padding: 20px;
+}
+
+.gallery-card h2 {
+    font-size: 1.35rem;
+    margin: 0 0 10px;
+}
+
+.gallery-card p {
+    color: #66777a;
+    font-size: 0.85rem;
+    margin: 0;
+    line-height: 1.7;
+}
+
+@media screen and (max-width: 850px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-card img {
+        height: 250px;
+    }
+}
+
+
+/* ==============================
+   VIDEO PAGE
+============================== */
+
+.video-section {
+    max-width: 950px;
+    text-align: center;
+}
+
+.video-section > p:not(.eyebrow) {
+    color: #66777a;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    background: #203f48;
+}
+
+.video-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.video-caption {
+    font-size: 0.8rem;
+    font-style: italic;
+    margin-top: 20px !important;
+}
+
+
+/* ==============================
+   VACATION PACKAGES
+============================== */
+
+.package-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    background: #ffffff;
+    border: 1px solid #e2dbd0;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 40px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.package-card > img {
+    width: 100%;
+    height: 100%;
+    min-height: 390px;
+    object-fit: cover;
+}
+
+.package-content {
+    padding: 30px 35px 30px 0;
+}
+
+.package-content h2 {
+    font-size: 2rem;
+    margin: 10px 0 15px;
+}
+
+.package-content h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    margin-top: 25px;
+}
+
+.package-content p {
+    color: #66777a;
+    font-size: 0.88rem;
+    margin: 10px 0;
+}
+
+.package-content a {
+    color: #a47b51;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.package-content a:hover {
+    color: #234c55;
+}
+
+.package-price {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem !important;
+    font-weight: 700;
+    color: #234c55 !important;
+    margin-top: 25px !important;
+}
+
+.package-price span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: #66777a;
+}
+
+@media screen and (max-width: 750px) {
+
+    .package-card {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .package-card > img {
+        height: 250px;
+        min-height: 0;
+    }
+
+    .package-content {
+        padding: 25px;
+    }
+
+}
+
+
+/* ==============================
+   CONTACT PAGE
+============================== */
+
+.contact-section {
+    max-width: 850px;
+}
+
+.contact-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-intro p:not(.eyebrow) {
+    color: #66777a;
+}
+
+.contact-form {
+    background: #ffffff;
+    padding: 35px;
+    border: 1px solid #e2dbd0;
+    border-radius: 14px;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.06);
+}
+
+.contact-form fieldset {
+    border: 1px solid #e2dbd0;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.contact-form legend {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    color: #234c55;
+    padding: 0 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.form-group > label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #34464b;
+}
+
+.contact-form input:not([type="radio"]),
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #d8d2c8;
+    border-radius: 7px;
+    background: #faf8f3;
+    color: #34464b;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #8baeb0;
+    border-color: #315f68;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+}
+
+.radio-option input {
+    accent-color: #315f68;
+    width: 17px;
+    height: 17px;
+}
+
+.radio-option label {
+    font-size: 0.85rem;
+    color: #66777a;
+}
+
+.submit-button {
+    border: none;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+}
+
+@media screen and (max-width: 600px) {
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .contact-form fieldset {
+        padding: 18px;
+    }
+
+}
+
+
+/* ==============================
+   THANK YOU PAGE
+============================== */
+
+.thank-you-page {
+    min-height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #f0eee7, #faf8f3);
+}
+
+.thank-you-content {
+    max-width: 650px;
+    background: #ffffff;
+    padding: 55px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.thank-you-content h1 {
+    font-size: 3.5rem;
+    margin: 15px 0;
+}
+
+.thank-you-content p:not(.eyebrow) {
+    color: #66777a;
+}

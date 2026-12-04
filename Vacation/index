@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover affordable vacations and unforgettable destinations with Escape Travel.">
+
+    <title>Escape Travel | Your Next Adventure</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container header-content">
+
+        <a href="index.html" class="logo">ESCAPE<span>TRAVEL</span></a>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="video.html">Video</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">EXPLORE MORE. WORRY LESS.</p>
+
+            <h1>Your next adventure<br>starts here.</h1>
+
+            <p>Discover beautiful destinations, unforgettable experiences, and vacations that fit your budget.</p>
+
+            <a href="destinations.html" class="button">Explore Destinations</a>
+
+            <p>
+    Escape Travel was created from a passion for exploring the world and helping people experience new places. The idea behind the company began with a simple goal: make planning a vacation easier, more enjoyable, and less stressful. Escape Travel was designed to help travelers discover destinations, compare vacation options, and find experiences that fit their interests and budgets.
+</p>
+
+<p>
+    The company focuses on individuals, couples, and families who want memorable vacations without the stress of planning every detail themselves. Whether someone is looking for a relaxing beach getaway, an adventurous trip, or a family vacation, Escape Travel aims to make every journey easier to plan and exciting to experience.
+</p>
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="intro container section">
+
+        <p class="eyebrow">WELCOME TO ESCAPE TRAVEL</p>
+
+        <h2>Travel more. Experience more.</h2>
+
+        <p>Escape Travel was created with one simple idea: everyone deserves the opportunity to explore the world. We help travelers discover exciting destinations without the stress of planning every detail. From tropical beaches to charming European cities, our goal is to make every trip memorable and affordable.</p>
+
+        <p>Whether you are planning a family vacation, a romantic getaway, or an adventure with friends, we make finding your next escape simple.</p>
+
+    </section>
+
+
+    <!-- FEATURED DESTINATIONS -->
+
+    <section class="featured section">
+
+        <div class="container">
+
+            <p class="eyebrow">FIND YOUR NEXT ESCAPE</p>
+
+            <h2>Popular Destinations</h2>
+
+            <div class="destination-preview">
+
+                <article class="preview-card">
+
+                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=900" alt="Tropical Bali landscape">
+
+                    <h3>Bali, Indonesia</h3>
+
+                    <p>Relax on beautiful beaches and explore tropical landscapes.</p>
+
+                </article>
+
+
+                <article class="preview-card">
+
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900" alt="Beautiful tropical beach">
+
+                    <h3>Maui, Hawaii</h3>
+
+                    <p>Enjoy island adventures, ocean views, and sunny days.</p>
+
+                </article>
+
+
+                <article class="preview-card">
+
+                    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Colorful Italian coastal village">
+
+                    <h3>Amalfi Coast, Italy</h3>
+
+                    <p>Experience coastal villages, incredible food, and culture.</p>
+
+                </article>
+
+            </div>
+
+            <a href="destinations.html" class="button">View All Destinations</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- TESTIMONIALS -->
+
+    <section class="section container">
+
+       <p class="eyebrow">TRAVELER STORIES</p>
+
+<h2>Sample Traveler Testimonials</h2>
+
+        <div class="testimonial-grid">
+
+            <article class="testimonial">
+
+                <p>"Planning our vacation was so easy. We found an amazing destination that fit our budget perfectly!"</p>
+
+                <h3>— The Anderson Family</h3>
+
+            </article>
+
+
+            <article class="testimonial">
+
+                <p>"Our trip to Hawaii was everything we hoped for. We loved how simple the entire process was."</p>
+
+                <h3>— Emily R.</h3>
+
+            </article>
+
+
+            <article class="testimonial">
+
+                <p>"Escape Travel helped us plan an unforgettable getaway without spending a fortune."</p>
+
+                <h3>— Michael and Sarah</h3>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+
+    <section class="callout">
+
+        <div class="container">
+
+            <h2>Ready for a change of scenery?</h2>
+
+            <p>Your next unforgettable vacation is closer than you think.</p>
+
+            <a href="packages.html" class="button button-light">Explore Our Packages</a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <div class="container">
+
+        <h2>ESCAPE TRAVEL</h2>
+
+        <p>Your next adventure starts here.</p>
+
+        <p>
+            <a href="contact.html">Contact Us</a> |
+            <a href="destinations.html">Explore Destinations</a>
+        </p>
+
+        <p class="copyright">&copy; 2026 Escape Travel. All rights reserved.</p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
+
